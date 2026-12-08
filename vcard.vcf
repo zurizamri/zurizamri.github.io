@@ -2,8 +2,11 @@ BEGIN:VCARD
 VERSION:3.0
 N:Majid;Zuri Maszamri;;;
 FN:Zuri Maszamri Majid
+TITLE:Architect
+ORG:Architects Section\, Department of Technical Services\, Public Works De
+ partment
 TEL;TYPE=WORK,VOICE:+673-8671746
 TEL;TYPE=CELL:+6738671746
 EMAIL;TYPE=INTERNET,WORK:zuri.majid@pwd.gov.bn
-REV:2026-12-08T05:23:08.772Z
+REV:2026-12-08T05:23:54.133Z
 END:VCARD
