@@ -6,7 +6,7 @@
   var root = document.documentElement;
   var app = document.getElementById('app');
 
-  if (data.settings && data.settings.accent) root.style.setProperty('--accent', data.settings.accent);
+  if (data.settings && data.settings.accent) root.style.setProperty('--brand', data.settings.accent);
 
   // ---------- Language ----------
   var lang = (function () {
