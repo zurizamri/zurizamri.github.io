@@ -1,3 +1,9 @@
+/* Name font: Arial Narrow where installed; Archivo Narrow (free, OFL) as a near-identical fallback on phones */
+@font-face {
+  font-family: "Archivo Narrow";
+  src: url("../fonts/archivo-narrow-700.woff2") format("woff2");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
 /* Public card — official look: white page, navy header band, centred identity, gold rule */
 .band {
   position: absolute; top: 0; left: 0; right: 0; height: 188px; z-index: -1;
@@ -32,20 +38,20 @@
 @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
 /* Identity: centred, avatar overlapping the band */
-.id-block { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 56px 0 26px; }
+.id-block { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 34px 0 26px; }
 .avatar {
-  width: 124px; height: 124px; border-radius: 50%; object-fit: cover;
+  width: 168px; height: 168px; border-radius: 50%; object-fit: cover;
   border: 4px solid var(--surface); box-shadow: 0 6px 22px -8px rgba(15,39,66,0.45);
   background: var(--surface);
 }
 .avatar-mono {
   display: grid; place-items: center; color: var(--navy);
-  font-family: var(--serif); font-size: 40px; font-weight: 600; letter-spacing: 0.06em;
+  font-family: var(--serif); font-size: 52px; font-weight: 600; letter-spacing: 0.06em;
   background: linear-gradient(180deg, #fff, #eef2f7);
 }
 .who h1 {
-  margin: 18px 0 0; font-family: var(--serif); font-weight: 600;
-  font-size: clamp(28px, 7.4vw, 36px); line-height: 1.1; letter-spacing: 0.005em; color: var(--ink);
+  margin: 18px 0 0; font-family: "Arial Narrow", "Archivo Narrow", "Roboto Condensed", Arial, sans-serif; font-weight: 700;
+  font-size: clamp(31px, 8.4vw, 40px); line-height: 1.08; letter-spacing: 0; color: var(--ink);
 }
 .role {
   margin: 10px 0 0; color: var(--accent); font-weight: 600;
