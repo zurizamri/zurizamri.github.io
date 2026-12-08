@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Zuri Maszamri Majid — Architect</title>
+  <meta name="description" content="Zuri Maszamri Majid — Architect">
+  <meta property="og:title" content="Zuri Maszamri Majid — Architect">
+  <meta property="og:description" content="Zuri Maszamri Majid — Architect">
+  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121314" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/profile.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="mark" aria-hidden="true">ZM</span>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ms">BM</button>
+      </div>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Toggle theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="card" id="app" aria-live="polite"></main>
+
+  <footer class="foot">
+    <button type="button" class="link-btn" id="shareBtn" hidden></button>
+    <span id="updated"></span>
+  </footer>
+
+  <script type="application/json" id="profile-data">{"name":"Zuri Maszamri Majid","designation":{"en":"Architect","ms":"Arkitek"},"organisation":null,"photo":null,"availability":{"status":"available","note":{"en":"","ms":""}},"contact":{},"saveContact":true,"bio":null,"fields":[{"en":"Architecture","ms":"Seni Bina"},{"en":"BIM (Revit)","ms":"BIM (Revit)"},{"en":"Blender visualisation","ms":"Visualisasi Blender"}],"experience":[{"title":{"en":"Architectural design","ms":"Reka bentuk seni bina"},"description":{"en":"","ms":""}},{"title":{"en":"Digital design","ms":"Reka bentuk digital"},"description":{"en":"","ms":""}},{"title":{"en":"Architectural visualisation","ms":"Visualisasi seni bina"},"description":{"en":"","ms":""}}],"languages":[{"en":"English","ms":"Bahasa Inggeris"},{"en":"Malay","ms":"Bahasa Melayu"}],"settings":{"defaultLang":"en","defaultTheme":"system","accent":"#b5835a"},"updatedAt":null}</script>
+  <script src="js/i18n.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
